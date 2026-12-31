@@ -1,0 +1,32 @@
+.product-compare {
+  padding: 24px;
+  margin: 32px 0;
+  background: #f5f7fa;
+  border-radius: 12px;
+}
+
+.product-compare h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.product-compare .compare-list {
+  display: grid;
+  gap: 12px;
+}
+
+.product-compare .compare-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  background: white;
+  border-radius: 8px;
+}
+
+.product-compare .compare-item button {
+  color: #c00;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
